@@ -158,16 +158,6 @@ export default function Scene5({ onComplete }: { onComplete: () => void }) {
                 </svg>
               </motion.div>
 
-              {/* Hands neatly centered at bottom */}
-              <div className="absolute bottom-5 md:bottom-6 inset-x-0 flex justify-center gap-4 md:gap-6 pointer-events-none">
-                <div className="w-9 h-9 md:w-11 md:h-11 bg-[#ffe4c4] rounded-full border-2 border-[#eebd9b] transform rotate-12 relative shadow">
-                  <div className="absolute -top-1 md:-top-1.5 left-1 w-2 md:w-2.5 h-5 md:h-6 bg-[#ffe4c4] rounded-full border-t-2 border-[#eebd9b]" />
-                </div>
-                <div className="w-9 h-9 md:w-11 md:h-11 bg-[#ffe4c4] rounded-full border-2 border-[#eebd9b] transform -rotate-12 relative shadow">
-                  <div className="absolute -top-1 md:-top-1.5 right-1 w-2 md:w-2.5 h-5 md:h-6 bg-[#ffe4c4] rounded-full border-t-2 border-[#eebd9b]" />
-                </div>
-              </div>
-
               {/* Swipe hint */}
               <motion.p
                 animate={{ opacity: [0.2, 0.7, 0.2] }}
